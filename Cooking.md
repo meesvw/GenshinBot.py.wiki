@@ -1,5 +1,3 @@
-# Cooking
-
 ## Usage
 
 Cooking is a way for you to convert your Cooking Ingredients into something delicious.
