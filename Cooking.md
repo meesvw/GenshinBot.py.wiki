@@ -13,66 +13,54 @@ The cooking will take some time depending on the difficulty of the recipe.
 
 Below here you can find all the available recipes.
 
-**Bacon**
-Usage: ``
-Ingredients:
-- Raw Meat 2x
-- Salt 2x
+**Bacon** (`gi!cook `)
+-Ingredients
+  - Raw Meat 2x
+  - Salt 2x
 
-**Butter**
-Usage: ``
-Ingredients:
-- Milk 2x
+**Butter** (`gi!cook `)
+- Ingredients:
+  - Milk 2x
 
-**Cheese**
-Usage: ``
+**Cheese** (`gi!cook `)
 Ingredients:
 - Milk 3x
 
-**Crab Roe**
-Usage: ``
+**Crab Roe** (`gi!cook `)
 Ingredients:
 - Crab 4x
 
-**Cream**
-Usage: ``
+**Cream** (`gi!cook `)
 Ingredients:
 - Milk 1x
 
-**Flour**
-Usage: ``
+**Flour** (`gi!cook `)
 Ingredients:
 - Wheat 1x
 
-**Ham**
-Usage: ``
+**Ham** (`gi!cook `)
 Ingredients:
 - Raw Meat 2x
 - Salt 1x
 
-**Jam**
-Usage: ``
+**Jam** (`gi!cook `)
 Ingredients:
 - Sunsettia 3x
 - Berry 2x
 - Sugar 1x
 
-**Raw Meat**
-Usage: ``
+**Raw Meat** (`gi!cook `)
 Ingredients:
 - Chilled Meat 1x
 
-**Sausage**
-Usage: ``
+**Sausage** (`gi!cook `)
 Ingredients:
 - Raw Meat 3x
 
-**Smoked Fowl**
-Usage: ``
+**Smoked Fowl** (`gi!cook `)
 Ingredients:
 - Fowl 3x
 
-**Sugar**
-Usage: ``
+**Sugar** (`gi!cook `)
 Ingredients:
 - Sweet Flower 2x
