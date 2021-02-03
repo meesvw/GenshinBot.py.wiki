@@ -13,5 +13,6 @@ Below you can find all the available recipes.
 
 | Food | Recipe | Command |
 | --- | --- | --- |
-| Bacon | 2x Raw Meat\n2x Salt | `gi!cook Bacon` |
+| Bacon | 2x Raw Meat
+2x Salt | `gi!cook Bacon` |
 | Butter | 1x Milk | `gi!cook Butter` |
