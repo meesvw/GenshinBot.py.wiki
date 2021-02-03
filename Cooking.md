@@ -5,7 +5,7 @@ Cooking is a way for you to convert your Cooking Ingredients into something deli
 To cook something simply typ:
 `gi!cook FoodName`
 
-The cooking will take some time depending on the difficulty of the recipe.
+Here you want to replace `foodName` with food from Genshin Impact.
 
 ## Recipes
 
