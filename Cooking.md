@@ -10,3 +10,8 @@ Here you want to replace `foodName` with food from Genshin Impact.
 ## Recipes
 
 Below you can find all the available recipes.
+
+| Food | Recipe | Command |
+| --- | --- | --- |
+| Bacon | 2x Raw Meat\n2x Salt | `gi!cook Bacon` |
+| Butter | 1x Milk | `gi!cook Butter` |
