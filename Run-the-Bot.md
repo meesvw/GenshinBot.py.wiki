@@ -1,5 +1,7 @@
 ### Important
 
+As of right now the only documented OS is Ubuntu, however GenshinBot.py is made using Python and should be compatible with almost any system. If you have any issue installing or running the bot feel free to reach out.
+
 - **Problems with installing**
   - I try to make the installation and maintenance as easy as possible. That said it will not always be perfect. If you experience any issues join the **[Discord Server](https://discord.gg/8GMKZTT22n)**.
 
