@@ -1,15 +1,4 @@
-## Usage
-
-Cooking is a way for you to convert your Cooking Ingredients into something delicious.
-
-To cook something simply typ:
-`gi!cook FoodName`
-
-Here you want to replace `foodName` with food from Genshin Impact.
-
-## Recipes
-
-Below you can find all the available recipes.
+Below you can find all the available recipes. If you want to search for a specific item just use: `CTRL` + `f` and type the name of the item.
 
 | Food | Recipe | Command |
 | --- | --- | --- |
