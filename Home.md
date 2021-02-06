@@ -5,7 +5,7 @@ If you're new here I want to thank you for using the Bot, or if you're a returni
 ### Questions?
 If you can't find what you're looking for feel free to ask for help (We won't bite, promised ;) ). The best place to reach us is through the official [Discord Server](https://discord.com/invite/8GMKZTT22n).
 
-### Support me
+### Support me ❤️
 By using the Bot you're supporting me and motivate me to make a better more robust Bot. Maybe in the future I will create donating pages.
 
 That said have fun and please enjoy the Bot <3
