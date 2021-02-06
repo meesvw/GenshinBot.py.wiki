@@ -1,1 +1,1 @@
-If you have any questions feel free to ask them in the official [Discord Server](https://discord.com/invite/8GMKZTT22n)
+Join the official [Discord Server](https://discord.com/invite/8GMKZTT22n)
