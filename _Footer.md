@@ -1,1 +1,0 @@
-**GenshinBot.py**
