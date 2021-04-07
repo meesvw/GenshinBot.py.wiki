@@ -17,6 +17,9 @@ In the new version of GenshinBot.py we've implemented the usage of Class objects
 | traveler_add | Adds traveler to user | User.traveler_add("amber") | returns True, False, None |
 | traveler_set | Sets user current equipped traveler | User.traveler_set("amber") | returns None, False, True, "traveler equipped", "traveler unknown" |
 
+### Difference `currency_add` `currency_update`
+`currency_update` checks if the user has the equivalant currency to perform an action. While `currency_add` will always perform the add or subtract.
+
 ## class Traveler:
 | Function | Description | Usage | Output |
 | --- | --- | --- | --- |
