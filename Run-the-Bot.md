@@ -12,7 +12,7 @@ As of right now the only documented OS is Ubuntu, however GenshinBot.py is made 
 
 - Requirements
   - Discord Bot Token **[Guide](https://discordpy.readthedocs.io/en/latest/discord.html)**
-  - Python 3.5.3 (or higher) **[Download](https://www.python.org/downloads/)**
+  - Python 3.8 (or higher) **[Download](https://www.python.org/downloads/)**
   - Python modules
     - dblpy **[Docs](https://pypi.org/project/dblpy/)**
     - discord.py **[Docs](https://discordpy.readthedocs.io/en/latest/intro.html)**
