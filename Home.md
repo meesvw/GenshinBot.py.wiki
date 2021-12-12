@@ -1,4 +1,4 @@
-## **Welcome to the GenshinBot.py wiki!**
+### **Welcome to the GenshinBot.py wiki!**
 
 ### Introduction
 On this wiki page you can find additional information on the bot.
